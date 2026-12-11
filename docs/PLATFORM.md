@@ -1,5 +1,7 @@
 # Nuxt setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 A Vue/Nuxt view and a private Node SDK backend.
 
 ```sh
